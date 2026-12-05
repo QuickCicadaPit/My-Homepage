@@ -62,3 +62,4 @@ Teaching
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams
+* Reviewer for LCFM 2025 (Workshop on Long Context Foundation Models)
